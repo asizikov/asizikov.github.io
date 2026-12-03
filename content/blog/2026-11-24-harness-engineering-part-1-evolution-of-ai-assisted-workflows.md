@@ -179,6 +179,7 @@ Continue with the series:
 
 - [Part 2: The human is the loop](/2026/11/25/harness-engineering-part-2-the-human-is-the-loop/)
 - [Part 3: Tell the agent when it's wrong](/2026/12/01/harness-engineering-part-3-tell-the-agent-when-its-wrong/)
+- [Part 4: Many sessions, one human](/2026/12/03/harness-engineering-part-4-many-sessions-one-human/)
 
 ## Disclosure
 

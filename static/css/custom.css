@@ -146,6 +146,8 @@ img, video { height: auto; }
 .prose ul, .prose ol { padding-left: 1.4em; }
 .prose li { margin-block: .4em; }
 .prose img { display: block; margin-inline: auto; }
+.prose .figure { display: block; }
+.prose .figure-caption { display: block; margin-top: 10px; color: #5b6060; font-size: .85em; text-align: center; }
 .prose blockquote { margin-inline: 0; border-left: 1px solid var(--ink); padding: 3px 0 3px 24px; font-size: 1.1em; }
 .prose pre { padding: 24px; overflow-x: auto; max-width: 100%; font: 13px/1.7 var(--mono); }
 .prose code { font-family: var(--mono); font-size: .83em; }

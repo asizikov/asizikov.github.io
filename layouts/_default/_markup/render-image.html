@@ -1,0 +1,5 @@
+{{- if .Title -}}
+<span class="figure"><img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"><span class="figure-caption">{{ .Title }}</span></span>
+{{- else -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"{{ with .Attributes }}{{ range $k, $v := . }} {{ $k }}="{{ $v }}"{{ end }}{{ end }}>
+{{- end -}}
